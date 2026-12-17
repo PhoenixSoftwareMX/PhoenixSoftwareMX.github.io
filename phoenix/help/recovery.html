@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fixing problems - Phoenix OS help</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><a class="brand" href="/">Phoenix Software</a></header>
+<nav>
+<a href="/">Home</a><span class="sep"> &middot;</span>
+<a href="/phoenix/">Phoenix OS</a><span class="sep"> &middot;</span>
+<a href="/phoenix/help/">Help</a><span class="sep"> &middot;</span>
+<a href="/firebird/">Firebird</a><span class="sep"> &middot;</span>
+<a href="/store/">Ember Store</a><span class="sep"> &middot;</span>
+<a href="/music/">Phoenix Music</a>
+</nav>
+<main>
+<h1>Fixing problems</h1>
+<h2>Something's broken: Repair</h2>
+<p><strong>Settings &gt; Updates &gt; Repair</strong> (or <code>update repair</code> in the Shell)
+downloads every Phoenix file again. Your accounts and files are kept.</p>
+<h2>It won't start: recovery mode</h2>
+<p>Press <strong>F8</strong> while Phoenix is starting up. After an administrator's name and password
+you get a recovery prompt. Type <code>repair</code> to download Phoenix again.</p>
+<h2>It crashed</h2>
+<p>If Phoenix crashes it shows the error and saves it in <code>/etc/crash.log</code>. Restarting
+usually sorts it. If it keeps happening, run Repair.</p>
+<p class="note">Editing files in <code>/system</code>, <code>/lib</code> or <code>/apps</code> can break
+Phoenix OS. Updates and Repair put them back.</p>
+<p><a href="./">Back to help</a></p>
+</main>
+<footer>&copy; 2026 Phoenix Software &middot; Made for CC: Tweaked &middot; Not affiliated with Mojang or Microsoft</footer>
+</body>
+</html>
