@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changing Phoenix OS files - Phoenix OS help</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><a class="brand" href="/">Phoenix Software</a></header>
+<nav>
+<a href="/">Home</a><span class="sep"> &middot;</span>
+<a href="/phoenix/">Phoenix OS</a><span class="sep"> &middot;</span>
+<a href="/phoenix/help/">Help</a><span class="sep"> &middot;</span>
+<a href="/firebird/">Firebird</a><span class="sep"> &middot;</span>
+<a href="/store/">Ember Store</a><span class="sep"> &middot;</span>
+<a href="/music/">Phoenix Music</a>
+</nav>
+<main>
+<h1>Changing Phoenix OS files</h1>
+<p class="note"><strong>Read all of this first.</strong> Changing Phoenix OS's own files can stop the
+computer starting, lose accounts, or open holes in its security. Updates and Repair put the
+original files back, so anything you change can be undone without warning. Phoenix Software
+can't help with problems caused by changed system files.</p>
+<h2>What's locked</h2>
+<p>The system (<code>/system</code>), libraries (<code>/lib</code>), built-in apps (<code>/apps</code>)
+and the start-up files (<code>/startup.lua</code>, <code>/startup</code>) are locked for everyone,
+administrators included. Programs that try to change them are told "Phoenix OS files are locked".
+Standard users can't change them at all.</p>
+<h2>Unlocking them (administrators)</h2>
+<ol>
+<li>Open <strong>Shell</strong>.</li>
+<li>Type <code>seal off</code>. If you're not an administrator, one has to sign off first.</li>
+<li>Type the administrator's password.</li>
+</ol>
+<p>They stay unlocked until you restart, sign out, or type <code>seal on</code>. Typing
+<code>seal</code> on its own says whether they're locked. Even unlocked, every program that
+changes one still has to ask first (Allow / Block).</p>
+<h2>If it all goes wrong</h2>
+<p>Use <a href="recovery.html">recovery mode</a>: <code>repair</code> puts every Phoenix OS file back,
+keeping accounts and files.</p>
+<p><a href="./">Back to help</a></p>
+</main>
+<footer>&copy; 2026 Phoenix Software &middot; Made for CC: Tweaked &middot; Not affiliated with Mojang or Microsoft</footer>
+</body>
+</html>
